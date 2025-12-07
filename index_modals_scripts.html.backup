@@ -1,0 +1,507 @@
+<!-- Login Modal -->
+<div class="modal fade" id="loginModal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+    aria-labelledby="loginModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <form id="login-form" method="POST" action="#">
+                <div class="modal-header">
+                    <h5 class="modal-title d-flex align-items-center">
+                        <i class="bi bi-person-circle fs-3 me-2"></i> Login
+                    </h5>
+                    <button type="reset" class="btn-close shadow-none" data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label class="form-label">Email / Mobile / Username</label>
+                        <input type="text" name="email_or_mobile" class="form-control shadow-none" required>
+                    </div>
+                    <div class="mb-4">
+                        <label class="form-label">Password</label>
+                        <input type="password" name="password" class="form-control shadow-none" required>
+                    </div>
+                    <div class="d-flex align-items-center justify-content-between mb-2">
+                        <button type="button" onclick="submitLogin()"
+                            class="btn text-white custom-bg shadow-none">LOGIN</button>
+                        <a href="javascript: void(0)" class="text-secondary text-decoration-none">Forgot Password?</a>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- Register Modal -->
+<div class="modal fade" id="registerModal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+    aria-labelledby="registerModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <form id="register-form">
+                <div class="modal-header">
+                    <h5 class="modal-title d-flex align-items-center">
+                        <i class="bi bi-person-lines-fill fs-3 me-2"></i> User Registration
+                    </h5>
+                    <button type="reset" class="btn-close shadow-none" data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <span class="badge rounded-pill bg-light text-dark mb-3 text-wrap lh-base">
+                        Note: Your details must match your ID (e.g., Passport, Driver's License) that will be required
+                        during check-in.
+                    </span>
+                    <div class="container-fluid">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Name</label>
+                                <input name="name" type="text" class="form-control shadow-none" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Email</label>
+                                <input name="email" type="email" class="form-control shadow-none" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Phone Number</label>
+                                <input name="phonenum" type="number" class="form-control shadow-none" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Address</label>
+                                <textarea name="address" class="form-control shadow-none" rows="1"></textarea>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">PIN Code</label>
+                                <input name="pincode" type="number" class="form-control shadow-none" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Date of Birth</label>
+                                <input name="dob" type="date" class="form-control shadow-none" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Password</label>
+                                <input name="pass" type="password" class="form-control shadow-none" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Confirm Password</label>
+                                <input name="cpass" type="password" class="form-control shadow-none" required>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-center my-1">
+                        <button type="button" onclick="submitRegister()"
+                            class="btn btn-dark shadow-none">REGISTER</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- Booking Modal -->
+<div class="modal fade" id="bookingModal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+    aria-labelledby="bookingModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Book Room</h5>
+                <button type="button" class="btn-close shadow-none" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <h5 id="booking-room-name" class="fw-bold"></h5>
+                        <h6 id="booking-room-price" class="mb-3"></h6>
+                    </div>
+                    <div class="col-lg-6">
+                        <form id="booking-form-modal">
+                            <input type="hidden" name="amenity_type">
+                            <input type="hidden" name="amenity_price">
+                            <input type="hidden" name="amenity_image">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Check-in</label>
+                                    <input type="date" name="check_in" class="form-control shadow-none" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Check-out</label>
+                                    <input type="date" name="check_out" class="form-control shadow-none" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Adults</label>
+                                    <input type="number" name="adults" class="form-control shadow-none" min="1"
+                                        value="1" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Children</label>
+                                    <input type="number" name="children" class="form-control shadow-none" min="0"
+                                        value="0" required>
+                                </div>
+                                <div class="col-12 mb-3">
+                                    <label class="form-label">Special Requests</label>
+                                    <textarea name="special_requests" class="form-control shadow-none"
+                                        rows="3"></textarea>
+                                </div>
+                                <div class="col-12 mb-3">
+                                    <label class="form-label">Total Price</label>
+                                    <h5 id="total_price" class="fw-bold">₱0</h5>
+                                </div>
+                                <div class="col-12">
+                                    <button type="button" onclick="submitBooking()"
+                                        class="btn text-white custom-bg w-100 shadow-none">PAY NOW</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- My Bookings Modal -->
+<div class="modal fade" id="myBookingsModal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+    aria-labelledby="myBookingsModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">My Bookings</h5>
+                <button type="button" class="btn-close shadow-none" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="table-responsive">
+                    <table class="table table-hover border">
+                        <thead class="bg-dark text-light">
+                            <tr>
+                                <th>Image</th>
+                                <th>Amenity</th>
+                                <th>Check-in</th>
+                                <th>Check-out</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                                <th>Date</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="booking-data">
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    var swiper = new Swiper(".swiper-container", {
+        effect: "flip",
+        grabCursor: true,
+        pagination: {
+            el: ".swiper-pagination",
+        },
+        navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
+        },
+        loop: true,
+        autoplay: {
+            delay: 3500,
+            disableOnInteraction: false,
+        }
+    });
+
+    // Typewriter Animation
+    function typeWriter(element) {
+        const text = element.getAttribute('data-text');
+        let i = 0;
+        element.classList.add('typing-active', 'blinking-cursor');
+
+        function typing() {
+            if (i < text.length) {
+                element.textContent += text.charAt(i);
+                i++;
+                setTimeout(typing, 50);
+            } else {
+                element.classList.remove('typing-active', 'blinking-cursor');
+            }
+        }
+        typing();
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        const h2 = document.querySelector('#tala-desc-container h2');
+        const paragraphs = document.querySelectorAll('#tala-desc-container p');
+
+        typeWriter(h2);
+
+        let currentDelay = h2.getAttribute('data-text').length * 50 + 200;
+
+        paragraphs.forEach((p, index) => {
+            const pLength = p.getAttribute('data-text').length;
+            setTimeout(() => {
+                typeWriter(p);
+            }, currentDelay);
+            currentDelay += pLength * 50 + 200;
+        });
+    });
+
+    // Registration Form Handler
+    function submitRegister() {
+        let register_form = document.getElementById('register-form');
+
+        let data = new FormData();
+
+        data.append('name', register_form.elements['name'].value);
+        data.append('email', register_form.elements['email'].value);
+        data.append('phonenum', register_form.elements['phonenum'].value);
+        data.append('address', register_form.elements['address'].value);
+        data.append('pincode', register_form.elements['pincode'].value);
+        data.append('dob', register_form.elements['dob'].value);
+        data.append('pass', register_form.elements['pass'].value);
+        data.append('cpass', register_form.elements['cpass'].value);
+        data.append('profile', '');
+        data.append('register', '');
+
+        var xhr = new XMLHttpRequest();
+        xhr.open("POST", "ajax/login_register.php", true);
+
+        xhr.onload = function () {
+            let response = this.responseText.trim();
+            if (response == 'pass_mismatch') {
+                alert('Password Mismatch!');
+            }
+            else if (response == 'email_already') {
+                alert('Email Already Registered!');
+            }
+            else if (response == 'phone_already') {
+                alert('Phone Number Already Registered!');
+            }
+            else if (response == 1) {
+                alert('Registration Successful!');
+                register_form.reset();
+                var myModal = document.getElementById('registerModal');
+                var modal = bootstrap.Modal.getInstance(myModal);
+                modal.hide();
+            }
+            else {
+                alert(response);
+                if (!form.checkValidity()) {
+                    form.reportValidity();
+                    return;
+                }
+
+                let data = new FormData(form);
+                data.append('create_booking', '');
+
+                let xhr = new XMLHttpRequest();
+                xhr.open("POST", "ajax/booking_handler.php", true);
+
+                xhr.onload = function () {
+                    if (this.responseText == 'not_logged_in') {
+                        alert('Please Login First!');
+                    } else if (this.responseText == 'past_date') {
+                        alert('Cannot book for a past date!');
+                    } else if (this.responseText == 'invalid_dates') {
+                        alert('Check-out date must be after Check-in date!');
+                    } else if (this.responseText == 'success') {
+                        alert('Booking Successful!');
+                        bootstrap.Modal.getInstance(document.getElementById('bookingModal')).hide();
+                        form.reset();
+                    } else {
+                        alert('Booking Failed: ' + this.responseText);
+                    }
+                }
+                xhr.send(data);
+            }
+
+            function calculatePrice() {
+                let form = document.getElementById('booking-form-modal');
+                let price = parseFloat(form.elements['amenity_price'].value);
+                let check_in = new Date(form.elements['check_in'].value);
+                let check_out = new Date(form.elements['check_out'].value);
+                let adults = parseInt(form.elements['adults'].value);
+                let children = parseInt(form.elements['children'].value);
+
+                if (check_in && check_out && check_out > check_in) {
+                    let diffTime = Math.abs(check_out - check_in);
+                    let diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+
+                    let total_people = adults + children;
+                    let extra_charge = 200 * total_people; // Extra charge per person
+
+                    let total_price = (price * diffDays) + extra_charge;
+
+                    document.getElementById('total_price').innerText = '₱' + total_price.toLocaleString();
+                } else {
+                    document.getElementById('total_price').innerText = '₱0';
+                }
+            }
+
+            // Login Form Handler
+            function submitLogin() {
+                let login_form = document.getElementById('login-form');
+
+                let data = new FormData();
+                data.append('email_or_mobile', login_form.elements['email_or_mobile'].value);
+                data.append('password', login_form.elements['password'].value);
+                data.append('login', '');
+
+                var xhr = new XMLHttpRequest();
+                xhr.open("POST", "ajax/login_register.php", true);
+
+                xhr.onload = function () {
+                    let response = this.responseText.trim();
+                    if (response == 'inv_email_mob') {
+                        alert('Invalid Email or Mobile Number!');
+                    }
+                    else if (response == 'not_verified') {
+                        alert('Email is not verified!');
+                    }
+                    else if (response == 'inactive') {
+                        alert('Account Suspended! Please contact Admin.');
+                    }
+                    else if (response == 'invalid_pass') {
+                        alert('Incorrect Password!');
+                    }
+                    else if (response == 'admin_login') {
+                        window.location.href = "admin/dashboard.php";
+                    }
+                    else if (response == 'user_login') {
+                        window.location.href = "index.php";
+                    }
+                    else {
+                        alert('Login response: ' + response);
+                    }
+                }
+
+                xhr.send(data);
+            }
+
+            // Load Booking History when My Bookings modal opens
+            var myBookingsModal = document.getElementById('myBookingsModal');
+            if (myBookingsModal) {
+                myBookingsModal.addEventListener('show.bs.modal', function (event) {
+                    console.log('My Bookings modal opened - fetching bookings...');
+
+                    let bookingData = document.getElementById('booking-data');
+                    bookingData.innerHTML = '<tr><td colspan="8" class="text-center"><i class="bi bi-arrow-clockwise spin"></i> Loading bookings...</td></tr>';
+
+                    // Fetch user bookings
+                    let xhr = new XMLHttpRequest();
+                    xhr.open("POST", "ajax/booking_handler.php", true);
+                    xhr.setRequestHeader("Content-Type", "application/x-www-form-urlencoded");
+
+                    xhr.onload = function () {
+                        try {
+                            // Check for empty response
+                            if (!this.responseText.trim()) {
+                                console.error('Empty response received');
+                                bookingData.innerHTML = '<tr><td colspan="8" class="text-center text-danger">Server returned empty response.</td></tr>';
+                                return;
+                            }
+
+                            let response = JSON.parse(this.responseText);
+
+                            if (response.error) {
+                                if (response.error === 'not_logged_in') {
+                                    bookingData.innerHTML = '<tr><td colspan="8" class="text-center text-danger">Please <a href="#" data-bs-toggle="modal" data-bs-target="#loginModal">Login</a> to view your bookings.</td></tr>';
+                                } else {
+                                    bookingData.innerHTML = '<tr><td colspan="8" class="text-center text-danger">Error: ' + response.error + '</td></tr>';
+                                }
+                                return;
+                            }
+
+                            if (response.length === 0) {
+                                bookingData.innerHTML = '<tr><td colspan="8" class="text-center">No bookings found. <a href="#booking-form">Book now!</a></td></tr>';
+                                return;
+                            }
+
+                            // Build table rows
+                            let html = '';
+                            response.forEach(booking => {
+                                let statusClass = 'badge bg-secondary'; // Default
+                                let statusText = booking.booking_status;
+                                let actionBtn = '';
+
+                                if (booking.booking_status === 'pending') {
+                                    statusClass = 'badge bg-warning text-dark';
+                                    statusText = 'Pending';
+                                    actionBtn = `<button onclick="cancelBooking(${booking.booking_id})" class="btn btn-danger btn-sm shadow-none">Cancel</button>`;
+                                } else if (booking.booking_status === 'approved' || booking.booking_status === 'confirmed') {
+                                    statusClass = 'badge bg-success';
+                                    statusText = 'Confirmed';
+                                } else if (booking.booking_status === 'cancelled') {
+                                    statusClass = 'badge bg-danger';
+                                    statusText = 'Cancelled';
+                                } else if (booking.booking_status === 'rejected') {
+                                    statusClass = 'badge bg-danger';
+                                    statusText = 'Rejected';
+                                } else if (booking.booking_status === 'completed') {
+                                    statusClass = 'badge bg-primary';
+                                    statusText = 'Completed';
+                                }
+
+                                html += '<tr>';
+                                let imageSrc = booking.amenity_image ? booking.amenity_image : '/tala/img/photos/444.jpg';
+                                html += '<td><img src="' + imageSrc + '" style="width: 50px; height: 50px; object-fit: cover;" alt="Amenity"></td>';
+                                html += '<td>' + booking.amenity_type + '</td>';
+                                html += '<td>' + booking.check_in + '</td>';
+                                html += '<td>' + booking.check_out + '</td>';
+                                html += '<td>₱' + parseFloat(booking.trans_amt).toLocaleString() + '</td>';
+                                html += '<td><span class="' + statusClass + '">' + statusText + '</span></td>';
+
+                                let date = new Date(booking.datentime);
+                                let dateStr = !isNaN(date.getTime()) ? date.toLocaleDateString() : booking.datentime;
+                                html += '<td>' + dateStr + '</td>';
+                                html += '<td>' + actionBtn + '</td>';
+                                html += '</tr>';
+                            });
+
+                            bookingData.innerHTML = html;
+                        } catch (e) {
+                            console.error('Error parsing booking data:', e);
+                            console.log('Raw response:', this.responseText);
+                            bookingData.innerHTML = '<tr><td colspan="8" class="text-center text-danger">Error loading bookings: ' + e.message + '<br><small>Check console for details</small></td></tr>';
+                        }
+                    };
+
+                    xhr.onerror = function () {
+                        console.error('Network error occurred');
+                        document.getElementById('booking-data').innerHTML = '<tr><td colspan="8" class="text-center text-danger">Network error - please try again</td></tr>';
+                    };
+
+                    xhr.send("get_user_bookings=1");
+                });
+            }
+
+            function cancelBooking(id) {
+                if (confirm('Are you sure you want to cancel this booking?')) {
+                    let xhr = new XMLHttpRequest();
+                    xhr.open("POST", "ajax/booking_handler.php", true);
+                    xhr.setRequestHeader("Content-Type", "application/x-www-form-urlencoded");
+
+                    xhr.onload = function () {
+                        if (this.responseText == 'success') {
+                            alert('Booking Cancelled!');
+                            // Refresh the modal
+                            var myBookingsModal = document.getElementById('myBookingsModal');
+                            var modal = bootstrap.Modal.getInstance(myBookingsModal);
+                            modal.hide();
+                            setTimeout(() => {
+                                modal.show();
+                            }, 100);
+                        } else {
+                            alert('Cancellation Failed: ' + this.responseText);
+                        }
+                    }
+
+                    xhr.send('cancel_booking=1&booking_id=' + id);
+                }
+            }
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+
+</body>
+
+</html>

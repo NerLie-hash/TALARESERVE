@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Booking Handler</title>
+</head>
+<body>
+    <h2>Testing booking_handler.php</h2>
+    <button onclick="testBookingHandler()">Test Get Bookings</button>
+    <div id="result"></div>
+
+    <script>
+        function testBookingHandler() {
+            console.log('Testing booking handler...');
+            
+            let xhr = new XMLHttpRequest();
+            xhr.open("POST", "booking_handler.php", true);
+            xhr.setRequestHeader("Content-Type", "application/x-www-form-urlencoded");
+            
+            xhr.onload = function() {
+                console.log('Response received:', this.responseText);
+                console.log('Status:', this.status);
+                document.getElementById('result').innerHTML = '<pre>' + this.responseText + '</pre>';
+            };
+            
+            xhr.onerror = function() {
+                console.error('Error occurred');
+                document.getElementById('result').innerHTML = 'Error occurred';
+            };
+            
+            xhr.send("get_user_bookings=1");
+        }
+    </script>
+</body>
+</html>

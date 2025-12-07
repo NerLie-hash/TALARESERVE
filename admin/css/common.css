@@ -1,0 +1,459 @@
+/* CSS Variables */
+:root {
+    --yellowgreen: #9acd32;
+    --yellowgreen-hover: #7fb800;
+    --chartreuse: #7fff00;
+    --chartreuse-hover: #6fdd00;
+    --lime: #cddc39;
+    --lime-hover: #afb42b;
+    --yellow: #ffeb3b;
+    --yellow-hover: #fdd835;
+    --dark-bg: #2c3e50;
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.h-font {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Gradient Badges for Stats */
+.gradient-purple {
+    background: linear-gradient(135deg, #9acd32 0%, #7cb518 100%);
+    color: #ffffff !important;
+}
+
+.gradient-purple h5,
+.gradient-purple small {
+    color: #ffffff !important;
+}
+
+/* Lime Green Button Override */
+.btn-success {
+    background-color: #9acd32 !important;
+    border-color: #9acd32 !important;
+    color: #ffffff !important;
+}
+
+.btn-success:hover {
+    background-color: #7cb518 !important;
+    border-color: #7cb518 !important;
+}
+
+/* Statistics Cards */
+.stats-card {
+    border-radius: 16px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.stats-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.stats-card .card-body {
+    position: relative;
+    overflow: hidden;
+}
+
+.stats-card i {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    font-size: 3rem;
+    opacity: 0.2;
+}
+
+.stats-card h1 {
+    font-weight: 700;
+    font-size: 2.5rem;
+}
+
+.stats-card h6 {
+    box-shadow: var(--shadow-md);
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Admin Header */
+#admin-header {
+    background: var(--dark-bg);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1001;
+    height: 56px;
+}
+
+/* Sidebar Styles */
+#dashboard-menu {
+    position: fixed;
+    height: calc(100vh - 56px);
+    z-index: 999;
+    top: 56px;
+    left: 0;
+    width: 180px;
+    background: var(--dark-bg);
+    color: white;
+    padding-top: 10px;
+    transition: all 0.3s;
+    box-shadow: var(--shadow-lg);
+}
+
+#dashboard-menu .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.7);
+    font-weight: 500;
+    padding: 10px 12px;
+    margin: 4px 8px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    font-size: 0.85rem;
+}
+
+#dashboard-menu .navbar-nav .nav-link:hover,
+#dashboard-menu .navbar-nav .nav-link.active {
+    color: white;
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateX(5px);
+}
+
+#dashboard-menu .navbar-nav .nav-link i {
+    margin-right: 8px;
+    font-size: 1rem;
+    width: 20px;
+    text-align: center;
+}
+
+/* Main Content */
+#main-content {
+    margin-left: 180px;
+    margin-top: 56px;
+    padding: 15px;
+    transition: all 0.3s;
+    min-height: calc(100vh - 56px);
+    background: #f8f9fa;
+    max-width: calc(100vw - 180px);
+    overflow-x: hidden;
+}
+
+/* Dashboard Header */
+.dashboard-header {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 2rem;
+}
+
+.dashboard-header h3 {
+    color: #2c3e50;
+    margin: 0;
+}
+
+.dashboard-header .text-muted {
+    color: #6c757d !important;
+    font-size: 0.95rem;
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: var(--shadow-sm);
+    background: white;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.card-header {
+    background: white;
+    border-bottom: 1px solid #eee;
+    padding: 1.5rem;
+    border-radius: 12px 12px 0 0 !important;
+}
+
+/* Custom Table - Compact Design */
+.custom-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 4px;
+    table-layout: auto;
+    font-size: 0.75rem;
+}
+
+.custom-table thead th {
+    border: none;
+    color: #6b7280;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.6rem;
+    letter-spacing: 0.02em;
+    padding: 6px 4px;
+    background: transparent;
+    white-space: nowrap;
+}
+
+.custom-table tbody tr {
+    background: white;
+    box-shadow: var(--shadow-sm);
+    transition: all 0.2s;
+}
+
+.custom-table tbody tr:hover {
+    box-shadow: var(--shadow-md);
+}
+
+.custom-table td {
+    border: none;
+    padding: 6px 4px;
+    vertical-align: middle;
+    font-size: 0.75rem;
+    max-width: 120px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.custom-table td:first-child {
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+    width: 30px;
+    text-align: center;
+}
+
+.custom-table td:last-child {
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    max-width: none;
+    overflow: visible;
+    white-space: nowrap;
+}
+
+/* User actions buttons - Very Compact */
+.user-actions {
+    display: flex;
+    gap: 2px;
+    flex-wrap: nowrap;
+}
+
+.user-actions .btn {
+    padding: 0.15rem 0.3rem;
+    font-size: 0.65rem;
+}
+
+/* Status Badges */
+.status-badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.025em;
+}
+
+.status-pending {
+    background-color: #fff7ed;
+    color: #c2410c;
+    border: 1px solid #ffedd5;
+}
+
+.status-confirmed {
+    background-color: #f0fdf4;
+    color: #15803d;
+    border: 1px solid #dcfce7;
+}
+
+.status-cancelled {
+    background-color: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fee2e2;
+}
+
+.status-completed {
+    background-color: #f3f4f6;
+    color: #374151;
+    border: 1px solid #e5e7eb;
+}
+
+/* Buttons */
+.btn-primary {
+    background: var(--yellowgreen);
+    border: none;
+    box-shadow: 0 4px 6px -1px rgba(154, 205, 50, 0.4);
+    font-weight: 500;
+    padding: 0.5rem 1.25rem;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: var(--yellowgreen-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px -1px rgba(154, 205, 50, 0.5);
+}
+
+/* Quick Actions Buttons */
+.btn-outline-primary {
+    border: 2px solid var(--yellowgreen);
+    color: var(--yellowgreen);
+    font-weight: 500;
+    padding: 0.625rem 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+    background: var(--yellowgreen);
+    border-color: var(--yellowgreen);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(154, 205, 50, 0.3);
+}
+
+.btn-outline-success {
+    border: 2px solid var(--chartreuse);
+    color: var(--chartreuse-hover);
+    font-weight: 500;
+    padding: 0.625rem 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-success:hover {
+    background: var(--chartreuse);
+    border-color: var(--chartreuse);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(127, 255, 0, 0.3);
+}
+
+.btn-outline-info {
+    border: 2px solid var(--lime);
+    color: var(--lime-hover);
+    font-weight: 500;
+    padding: 0.625rem 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-info:hover {
+    background: var(--lime);
+    border-color: var(--lime);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(205, 220, 57, 0.3);
+}
+
+.btn-outline-warning {
+    border: 2px solid var(--yellow);
+    color: var(--yellow-hover);
+    font-weight: 500;
+    padding: 0.625rem 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-warning:hover {
+    background: var(--yellow);
+    border-color: var(--yellow);
+    color: #333;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(255, 235, 59, 0.3);
+}
+
+/* Animations */
+.fade-in-up {
+    animation: fadeInUp 0.5s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media screen and (max-width: 991px) {
+    #dashboard-menu {
+        height: auto;
+        width: 100%;
+        position: relative;
+        padding-top: 0;
+    }
+
+    #main-content {
+        margin-left: 0;
+        padding: 15px;
+    }
+
+    .custom-table {
+        font-size: 0.85rem;
+    }
+
+    .custom-table td,
+    .custom-table th {
+        padding: 10px 8px;
+        white-space: nowrap;
+    }
+
+    .stats-card h1 {
+        font-size: 1.8rem;
+    }
+
+    .stats-card i {
+        font-size: 2rem;
+    }
+}
+
+/* Prevent page from being too wide */
+html,
+body {
+    overflow-x: hidden;
+    max-width: 100vw;
+}
+
+#main-content {
+    overflow-x: hidden;
+}
+
+/* Better table responsiveness */
+.table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 0 -1px;
+}
+
+.custom-table {
+    min-width: auto;
+}
+
+/* Compact table for small screens */
+@media screen and (max-width: 768px) {
+
+    .custom-table td,
+    .custom-table th {
+        padding: 8px 6px;
+        font-size: 0.8rem;
+    }
+
+    .btn-group-sm .btn {
+        padding: 0.25rem 0.4rem;
+        font-size: 0.75rem;
+    }
+
+    .status-badge {
+        padding: 4px 8px;
+        font-size: 0.65rem;
+    }
+}

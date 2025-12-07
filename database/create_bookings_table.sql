@@ -1,0 +1,25 @@
+-- Create bookings table for TALA Beach Reservation System
+CREATE TABLE IF NOT EXISTS `bookings` (
+  `booking_id` INT(11) NOT NULL AUTO_INCREMENT,
+  `user_id` INT(11) NOT NULL,
+  `user_name` VARCHAR(100) NOT NULL,
+  `user_email` VARCHAR(150) NOT NULL,
+  `user_phone` VARCHAR(20) NOT NULL,
+  `amenity_type` VARCHAR(100) NOT NULL,
+  `amenity_price` DECIMAL(10,2) NOT NULL,
+  `amenity_image` VARCHAR(255) DEFAULT NULL,
+  `check_in` DATE NOT NULL,
+  `check_out` DATE NOT NULL,
+  `adults` INT(11) NOT NULL DEFAULT 1,
+  `children` INT(11) NOT NULL DEFAULT 0,
+  `total_days` INT(11) NOT NULL,
+  `trans_amt` DECIMAL(10,2) NOT NULL,
+  `booking_status` ENUM('pending','approved','confirmed','rejected','cancelled','completed') NOT NULL DEFAULT 'pending',
+  `special_requests` TEXT DEFAULT NULL,
+  `datentime` DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (`booking_id`),
+  KEY `user_id` (`user_id`),
+  KEY `booking_status` (`booking_status`),
+  KEY `check_in` (`check_in`),
+  CONSTRAINT `bookings_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `user_cred` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;

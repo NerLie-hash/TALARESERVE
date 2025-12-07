@@ -1,0 +1,1311 @@
+Request: 2025-12-02 02:21:45
+POST: Array
+(
+    [amenity_type] => VIP CABANA
+    [amenity_price] => 1500
+    [amenity_image] => /tala/img/photos/444.jpg
+    [check_in] => 2025-12-12
+    [check_out] => 2025-12-25
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 6
+    [uName] => jerdey
+    [uEmail] => jerdey@gmail.com
+    [uPic] => 
+    [uPhone] => 12343231
+)
+
+Insert Success. Affected rows: 1
+Request: 2025-12-02 02:26:01
+POST: Array
+(
+    [get_user_bookings] => 1
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 6
+    [uName] => jerdey
+    [uEmail] => jerdey@gmail.com
+)
+
+get_user_bookings request received
+Fetching bookings for User ID: 6
+Found 7 bookings
+Request: 2025-12-02 02:29:44
+POST: Array
+(
+    [amenity_type] => VIP CABANA
+    [amenity_price] => 1500
+    [amenity_image] => /tala/img/photos/444.jpg
+    [check_in] => 2025-12-02
+    [check_out] => 2025-12-06
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 6
+    [uName] => jerdey
+    [uEmail] => jerdey@gmail.com
+    [uPic] => 
+    [uPhone] => 12343231
+)
+
+Insert Success. Affected rows: 1
+Request: 2025-12-02 02:33:16
+POST: Array
+(
+    [amenity_type] => VIP CABANA
+    [amenity_price] => 1500
+    [amenity_image] => /tala/img/photos/444.jpg
+    [check_in] => 2025-12-03
+    [check_out] => 2025-12-05
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 6
+    [uName] => jerdey
+    [uEmail] => jerdey@gmail.com
+    [uPic] => 
+    [uPhone] => 12343231
+)
+
+Insert Success. Affected rows: 1
+Request: 2025-12-02 02:52:10
+POST: Array
+(
+    [amenity_type] => VIP CABANA
+    [amenity_price] => 1500
+    [amenity_image] => /tala/img/photos/444.jpg
+    [check_in] => 2025-12-02
+    [check_out] => 2025-12-04
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 6
+    [uName] => jerdey
+    [uEmail] => jerdey@gmail.com
+    [uPic] => 
+    [uPhone] => 12343231
+)
+
+Insert Success. Affected rows: 1
+Request: 2025-12-02 03:11:36
+POST: Array
+(
+    [amenity_type] => VIP CABANA
+    [amenity_price] => 1500
+    [amenity_image] => /tala/img/photos/444.jpg
+    [check_in] => 2025-12-03
+    [check_out] => 2025-12-04
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 6
+    [uName] => jerdey
+    [uEmail] => jerdey@gmail.com
+    [uPic] => 
+    [uPhone] => 12343231
+)
+
+Insert Success. Affected rows: 1
+Request: 2025-12-02 03:13:52
+POST: Array
+(
+    [amenity_type] => VIP CABANA
+    [amenity_price] => 1500
+    [amenity_image] => /tala/img/photos/444.jpg
+    [check_in] => 2025-12-15
+    [check_out] => 2025-12-16
+    [adults] => 21
+    [children] => 00
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 6
+    [uName] => jerdey
+)
+
+Request: 2025-12-02 03:14:12
+POST: Array
+(
+    [amenity_type] => VIP CABANA
+    [amenity_price] => 1500
+    [amenity_image] => /tala/img/photos/444.jpg
+    [check_in] => 2025-12-15
+    [check_out] => 2025-12-16
+    [adults] => 21
+    [children] => 00
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 6
+    [uName] => jerdey
+)
+
+Request: 2025-12-02 03:14:34
+POST: Array
+(
+    [amenity_type] => VIP CABANA
+    [amenity_price] => 1500
+    [amenity_image] => /tala/img/photos/444.jpg
+    [check_in] => 2025-12-15
+    [check_out] => 2025-12-16
+    [adults] => 221
+    [children] => 000
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 6
+    [uName] => jerdey
+)
+
+Request: 2025-12-02 03:34:45
+POST: Array
+(
+    [amenity_type] => VIP CABANA
+    [amenity_price] => 1500
+    [amenity_image] => /tala/img/photos/444.jpg
+    [check_in] => 2025-12-10
+    [check_out] => 2025-12-15
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 6
+    [uName] => jerdey
+)
+
+Request: 2025-12-02 03:37:12
+POST: Array
+(
+    [amenity_type] => VIP CABANA
+    [amenity_price] => 1500
+    [amenity_image] => /tala/img/photos/444.jpg
+    [check_in] => 2025-12-04
+    [check_out] => 2025-12-12
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 6
+    [uName] => jerdey
+    [uEmail] => jerdey@gmail.com
+    [uPic] => 
+    [uPhone] => 12343231
+)
+
+Insert Success. Affected rows: 1
+Request: 2025-12-02 07:01:26
+POST: Array
+(
+    [amenity_type] => VIP CABANA
+    [amenity_price] => 1500
+    [amenity_image] => /tala/img/photos/11.jpg
+    [check_in] => 2025-12-04
+    [check_out] => 2025-12-11
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+Request: 2025-12-02 07:32:01
+POST: Array
+(
+    [get_user_bookings] => 1
+)
+
+Request: 2025-12-02 07:32:11
+POST: Array
+(
+    [amenity_type] => PREMIUM BEACH BED
+    [amenity_price] => 800
+    [amenity_image] => /tala/img/photos/11.jpg
+    [check_in] => 2025-12-03
+    [check_out] => 2025-12-06
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+Request: 2025-12-02 07:34:02
+POST: Array
+(
+    [get_user_bookings] => 1
+)
+
+Request: 2025-12-02 07:44:42
+POST: Array
+(
+    [amenity_type] => VIP CABANA
+    [amenity_price] => 1500
+    [amenity_image] => /tala/img/photos/11.jpg
+    [check_in] => 2025-12-02
+    [check_out] => 2025-12-06
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+Request: 2025-12-02 07:51:56
+POST: Array
+(
+    [amenity_type] => VIP CABANA
+    [amenity_price] => 1500
+    [amenity_image] => /tala/img/photos/444.jpg
+    [check_in] => 2025-12-02
+    [check_out] => 2025-12-11
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+Request: 2025-12-02 09:19:25
+POST: Array
+(
+    [amenity_type] => VIP CABANA
+    [amenity_price] => 1500
+    [amenity_image] => /tala/img/photos/444.jpg
+    [check_in] => 2025-12-03
+    [check_out] => 2025-12-18
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+Request: 2025-12-02 09:53:01
+POST: Array
+(
+    [amenity_type] => VIP CABANA
+    [amenity_price] => 1500
+    [amenity_image] => /tala/img/photos/444.jpg
+    [check_in] => 2025-12-03
+    [check_out] => 2025-12-04
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 9
+    [uName] => rere
+    [uEmail] => rere@gmail.com
+    [uPic] => 
+    [uPhone] => 123123143
+)
+
+Request: 2025-12-02 10:28:05
+POST: Array
+(
+    [amenity_type] => VIP CABANA
+    [amenity_price] => 1500
+    [amenity_image] => /tala/img/photos/444.jpg
+    [check_in] => 2025-12-03
+    [check_out] => 2025-12-25
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 6
+    [uName] => jerdey
+    [uEmail] => jerdey@gmail.com
+    [uPic] => 
+    [uPhone] => 12343231
+)
+
+Request: 2025-12-02 10:31:17
+POST: Array
+(
+    [amenity_type] => VIP CABANA
+    [amenity_price] => 1500
+    [amenity_image] => /tala/img/photos/444.jpg
+    [check_in] => 2025-12-03
+    [check_out] => 2025-12-17
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 6
+    [uName] => jerdey
+    [uEmail] => jerdey@gmail.com
+    [uPic] => 
+    [uPhone] => 12343231
+)
+
+Request: 2025-12-02 10:31:22
+POST: Array
+(
+    [cancel_booking] => 1
+    [booking_id] => 31
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 6
+    [uName] => jerdey
+    [uEmail] => jerdey@gmail.com
+    [uPic] => 
+    [uPhone] => 12343231
+)
+
+Request: 2025-12-02 16:31:26
+POST: Array
+(
+    [amenity_type] => VIP CABANA
+    [amenity_price] => 1500
+    [amenity_image] => /tala/img/photos/11.jpg
+    [check_in] => 2025-12-03
+    [check_out] => 2025-12-11
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 6
+    [uName] => jerdey
+    [uEmail] => jerdey@gmail.com
+    [uPic] => 
+    [uPhone] => 12343231
+)
+
+Request: 2025-12-03 14:47:19
+POST: Array
+(
+    [amenity_type] => VIP CABANA
+    [amenity_price] => 1500
+    [amenity_image] => /tala/img/photos/444.jpg
+    [check_in] => 2025-12-03
+    [check_out] => 2025-12-04
+    [adults] => 2
+    [children] => 1
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+Request: 2025-12-05 03:35:44
+POST: Array
+(
+    [amenity_type] => VIP CABANA
+    [amenity_price] => 1500
+    [check_in] => 2025-12-06
+    [check_out] => 2025-12-12
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+Request: 2025-12-05 03:37:14
+POST: Array
+(
+    [amenity_type] => VIP CABANA
+    [amenity_price] => 1500
+    [amenity_image] => img/photos/444.jpg
+    [check_in] => 2025-12-06
+    [check_out] => 2025-12-11
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+Request: 2025-12-05 03:38:12
+POST: Array
+(
+    [amenity_type] => VIP CABANA
+    [amenity_price] => 1500
+    [amenity_image] => img/photos/10.webp
+    [check_in] => 2025-12-05
+    [check_out] => 2025-12-09
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+Request: 2025-12-05 03:39:47
+POST: Array
+(
+    [get_user_bookings] => true
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+Request: 2025-12-05 03:39:56
+POST: Array
+(
+    [get_user_bookings] => true
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+Request: 2025-12-05 03:40:05
+POST: Array
+(
+    [amenity_type] => VIP CABANA
+    [amenity_price] => 1500
+    [amenity_image] => img/photos/10.webp
+    [check_in] => 2025-12-06
+    [check_out] => 2025-12-11
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+Request: 2025-12-05 03:40:07
+POST: Array
+(
+    [get_user_bookings] => true
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+Request: 2025-12-05 03:40:23
+POST: Array
+(
+    [get_user_bookings] => true
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+Request: 2025-12-05 03:47:14
+POST: Array
+(
+    [get_user_bookings] => true
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 10
+)
+
+get_user_bookings called at 2025-12-05 03:47:14
+Session login status: true
+Session uId: 10
+Fetching bookings for user_id: 10
+Found 4 bookings
+Request: 2025-12-05 03:47:53
+POST: Array
+(
+    [get_user_bookings] => true
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+get_user_bookings called at 2025-12-05 03:47:53
+Session login status: true
+Session uId: 10
+Fetching bookings for user_id: 10
+Found 4 bookings
+Request: 2025-12-05 03:51:49
+POST: Array
+(
+    [get_user_bookings] => true
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+get_user_bookings called at 2025-12-05 03:51:49
+Session login status: true
+Session uId: 10
+Fetching bookings for user_id: 10
+Found 4 bookings
+Request: 2025-12-05 03:54:54
+POST: Array
+(
+    [amenity_type] => DELUXE CABANA
+    [amenity_price] => 1200
+    [amenity_image] => /img/photos/444.jpg
+    [check_in] => 2025-12-06
+    [check_out] => 2025-12-06
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+Request: 2025-12-05 03:54:59
+POST: Array
+(
+    [amenity_type] => DELUXE CABANA
+    [amenity_price] => 1200
+    [amenity_image] => /img/photos/444.jpg
+    [check_in] => 2025-12-06
+    [check_out] => 2025-12-10
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+Request: 2025-12-05 03:55:02
+POST: Array
+(
+    [get_user_bookings] => true
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+get_user_bookings called at 2025-12-05 03:55:02
+Session login status: true
+Session uId: 10
+Fetching bookings for user_id: 10
+Found 5 bookings
+Request: 2025-12-05 03:58:53
+POST: Array
+(
+    [get_user_bookings] => true
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+get_user_bookings called at 2025-12-05 03:58:53
+Session login status: true
+Session uId: 10
+Fetching bookings for user_id: 10
+Found 5 bookings
+Request: 2025-12-05 04:10:03
+POST: Array
+(
+    [get_user_bookings] => true
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 11
+    [uName] => alz
+    [uEmail] => alz@gmail.com
+    [uPic] => 
+    [uPhone] => 09678654312
+)
+
+get_user_bookings called at 2025-12-05 04:10:03
+Session login status: true
+Session uId: 11
+Fetching bookings for user_id: 11
+Found 0 bookings
+Request: 2025-12-05 04:10:11
+POST: Array
+(
+    [get_user_bookings] => true
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+get_user_bookings called at 2025-12-05 04:10:11
+Session login status: true
+Session uId: 10
+Fetching bookings for user_id: 10
+Found 5 bookings
+Request: 2025-12-05 04:10:58
+POST: Array
+(
+    [get_user_bookings] => true
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+get_user_bookings called at 2025-12-05 04:10:58
+Session login status: true
+Session uId: 10
+Fetching bookings for user_id: 10
+Found 5 bookings
+Request: 2025-12-05 05:42:35
+POST: Array
+(
+    [get_user_bookings] => true
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 6
+    [uName] => jerdey
+    [uEmail] => jerdey@gmail.com
+    [uPic] => 
+    [uPhone] => 12343231
+)
+
+get_user_bookings called at 2025-12-05 05:42:35
+Session login status: true
+Session uId: 6
+Fetching bookings for user_id: 6
+Found 2 bookings
+Request: 2025-12-05 05:43:26
+POST: Array
+(
+    [get_user_bookings] => true
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 6
+    [uName] => jerdey
+    [uEmail] => jerdey@gmail.com
+    [uPic] => 
+    [uPhone] => 12343231
+)
+
+get_user_bookings called at 2025-12-05 05:43:26
+Session login status: true
+Session uId: 6
+Fetching bookings for user_id: 6
+Found 2 bookings
+Request: 2025-12-05 12:20:14
+POST: Array
+(
+    [get_user_bookings] => true
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 6
+    [uName] => jerdey
+    [uEmail] => jerdey@gmail.com
+    [uPic] => 
+    [uPhone] => 12343231
+    [adminLogin] => 1
+    [adminId] => 1
+)
+
+get_user_bookings called at 2025-12-05 12:20:14
+Session login status: true
+Session uId: 6
+Fetching bookings for user_id: 6
+Found 2 bookings
+Request: 2025-12-05 12:45:52
+POST: Array
+(
+    [amenity_type] => DELUXE CABANA
+    [amenity_price] => 1200
+    [amenity_image] => /tala/images/amenities/IMG_1764931860.jpg
+    [check_in] => 2025-12-15
+    [check_out] => 2025-12-16
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [adminLogin] => 1
+    [adminId] => 1
+    [login] => 1
+    [uId] => 6
+    [uName] => jerdey
+    [uEmail] => jerdey@gmail.com
+    [uPic] => 
+    [uPhone] => 12343231
+)
+
+Request: 2025-12-05 12:45:55
+POST: Array
+(
+    [get_user_bookings] => true
+)
+
+SESSION: Array
+(
+    [adminLogin] => 1
+    [adminId] => 1
+    [login] => 1
+    [uId] => 6
+    [uName] => jerdey
+    [uEmail] => jerdey@gmail.com
+    [uPic] => 
+    [uPhone] => 12343231
+)
+
+get_user_bookings called at 2025-12-05 12:45:55
+Session login status: true
+Session uId: 6
+Fetching bookings for user_id: 6
+Found 3 bookings
+Request: 2025-12-05 12:57:28
+POST: Array
+(
+    [get_user_bookings] => true
+)
+
+SESSION: Array
+(
+    [adminLogin] => 1
+    [adminId] => 1
+    [login] => 1
+    [uId] => 6
+    [uName] => jerdey
+    [uEmail] => jerdey@gmail.com
+    [uPic] => 
+    [uPhone] => 12343231
+)
+
+get_user_bookings called at 2025-12-05 12:57:28
+Session login status: true
+Session uId: 6
+Fetching bookings for user_id: 6
+Found 3 bookings
+Request: 2025-12-05 13:02:43
+POST: Array
+(
+    [get_user_bookings] => true
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+get_user_bookings called at 2025-12-05 13:02:43
+Session login status: true
+Session uId: 10
+Fetching bookings for user_id: 10
+Found 5 bookings
+Request: 2025-12-05 13:08:29
+POST: Array
+(
+    [get_user_bookings] => true
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+get_user_bookings called at 2025-12-05 13:08:29
+Session login status: true
+Session uId: 10
+Fetching bookings for user_id: 10
+Found 5 bookings
+Request: 2025-12-05 13:51:36
+POST: Array
+(
+    [get_user_bookings] => true
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+get_user_bookings called at 2025-12-05 13:51:36
+Session login status: true
+Session uId: 10
+Fetching bookings for user_id: 10
+Found 5 bookings
+Request: 2025-12-06 02:44:53
+POST: Array
+(
+    [get_user_bookings] => true
+)
+
+SESSION: Array
+(
+    [adminLogin] => 1
+    [adminId] => 1
+    [adminName] => admin@gmail.com
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+get_user_bookings called at 2025-12-06 02:44:53
+Session login status: true
+Session uId: 10
+Fetching bookings for user_id: 10
+Found 5 bookings
+Request: 2025-12-06 02:48:53
+POST: Array
+(
+    [amenity_type] => LONG TABLE SET
+    [amenity_price] => 700
+    [amenity_image] => /tala/images/amenities/IMG_1764932316.webp
+    [check_in] => 2025-12-07
+    [check_out] => 2025-12-08
+    [adults] => 5
+    [children] => 3
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+Request: 2025-12-06 02:59:42
+POST: Array
+(
+    [amenity_type] => LONG TABLE SET
+    [amenity_price] => 700
+    [amenity_image] => /tala/images/amenities/IMG_1764932316.webp
+    [check_in] => 2025-12-07
+    [check_out] => 2025-12-08
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [adminLogin] => 1
+    [adminId] => 1
+    [adminName] => admin@gmail.com
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+Request: 2025-12-06 04:37:37
+POST: Array
+(
+    [get_user_bookings] => true
+)
+
+SESSION: Array
+(
+    [adminLogin] => 1
+    [adminId] => 1
+    [adminName] => admin@gmail.com
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+get_user_bookings called at 2025-12-06 04:37:37
+Session login status: true
+Session uId: 10
+Fetching bookings for user_id: 10
+Found 1 bookings
+Request: 2025-12-06 05:42:15
+POST: Array
+(
+    [amenity_type] => LONG TABLE SET
+    [amenity_price] => 700
+    [amenity_image] => /tala/images/amenities/IMG_1764932316.webp
+    [check_in] => 2025-12-07
+    [check_out] => 2025-12-08
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [adminLogin] => 1
+    [adminId] => 1
+    [adminName] => admin@gmail.com
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+Request: 2025-12-06 05:50:46
+POST: Array
+(
+    [amenity_type] => REGULAR BEACH BED
+    [amenity_price] => 200
+    [amenity_image] => /tala/images/amenities/IMG_1764931860.jpg
+    [check_in] => 2025-12-07
+    [check_out] => 2025-12-08
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+Request: 2025-12-06 05:50:52
+POST: Array
+(
+    [get_user_bookings] => true
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+get_user_bookings called at 2025-12-06 05:50:52
+Session login status: true
+Session uId: 10
+Fetching bookings for user_id: 10
+Found 2 bookings
+Request: 2025-12-06 05:57:55
+POST: Array
+(
+    [amenity_type] => PREMIUM BEACH BED
+    [amenity_price] => 250
+    [amenity_image] => /tala/images/amenities/IMG_1764931822.jpg
+    [check_in] => 2025-12-07
+    [check_out] => 2025-12-08
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 12
+    [uName] => anna
+    [uEmail] => anna@gmail.com
+    [uPic] => 
+    [uPhone] => 09931246756
+)
+
+Request: 2025-12-06 06:18:04
+POST: Array
+(
+    [amenity_type] => LONG TABLE SET
+    [amenity_price] => 700
+    [amenity_image] => /tala/images/amenities/IMG_1764932316.webp
+    [check_in] => 2025-12-07
+    [check_out] => 2025-12-08
+    [adults] => 1
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [login] => 1
+    [uId] => 10
+    [uName] => Camille Ariola
+    [uEmail] => ariolacamille64@gmail.com
+    [uPic] => 
+    [uPhone] => 09756910042
+)
+
+Request: 2025-12-06 06:46:19
+POST: Array
+(
+    [amenity_type] => REGULAR TENT
+    [amenity_price] => 300
+    [amenity_image] => /tala/images/amenities/IMG_1764991963.jpg
+    [check_in] => 2025-12-07
+    [check_out] => 2025-12-08
+    [adults] => 2
+    [children] => 0
+    [special_requests] => 
+    [create_booking] => 
+)
+
+SESSION: Array
+(
+    [adminLogin] => 1
+    [adminId] => 1
+    [adminName] => admin@gmail.com
+    [login] => 1
+    [uId] => 13
+    [uName] => Lance Reyes
+    [uEmail] => reyesohnmel295@gmail.com
+    [uPic] => 
+    [uPhone] => 09934172201
+)
+
+Request: 2025-12-06 06:46:32
+POST: Array
+(
+    [get_user_bookings] => true
+)
+
+SESSION: Array
+(
+    [adminLogin] => 1
+    [adminId] => 1
+    [adminName] => admin@gmail.com
+    [login] => 1
+    [uId] => 13
+    [uName] => Lance Reyes
+    [uEmail] => reyesohnmel295@gmail.com
+    [uPic] => 
+    [uPhone] => 09934172201
+)
+
+get_user_bookings called at 2025-12-06 06:46:32
+Session login status: true
+Session uId: 13
+Fetching bookings for user_id: 13
+Found 1 bookings
